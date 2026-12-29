@@ -1,0 +1,14 @@
+Perhovin Studio
+Copyright 2026 Perhovin
+
+Licensed under the Apache License, Version 2.0, see LICENSE.
+
+Parts by others in this repository:
+- studio/so101: model of the SO-101 arm from TheRobotStudio/SO-ARM100, Apache-2.0, not changed. See studio/so101/README.md
+- studio/web/vendor/htm-preact.js: htm (Apache-2.0) and Preact (MIT). See studio/web/vendor/LICENSES.md
+
+Not in this repository, installed or downloaded separately:
+- LeRobot (Apache-2.0), PyTorch, MuJoCo and the other libraries of requirements.txt, each under its own licence
+- speech models of Vosk (Apache-2.0), fetched by tools/get_speech.py
+
+An independent project. Not made or approved by Seeed Studio, TheRobotStudio or Hugging Face. Their names only say what the program works with.

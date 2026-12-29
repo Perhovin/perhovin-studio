@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Fetched by tools/get_speech.py
+studio/speech/
+
+# Spoken by the voices of Windows for the tests, not ours to share
+tests/speech/
