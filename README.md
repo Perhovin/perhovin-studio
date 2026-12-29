@@ -2,11 +2,13 @@
 
 A local Windows program for the robot arm SO-ARM101. It leads you from the first check of the arm to a tested model, step by step, and explains what each step is and why it is needed.
 
-[Watch the film (54 s) and try the score calculator](https://huggingface.co/spaces/Perhovin/perhovin-studio)
+[![Film about Perhovin Studio](docs/film.webp)](https://huggingface.co/spaces/Perhovin/perhovin-studio)
+
+[Watch it with music and try the score calculator](https://huggingface.co/spaces/Perhovin/perhovin-studio)
 
 ![The results of a trial with the range where the true success rate may be](docs/trials.png)
 
-*The pictures show the virtual arm and example data.*
+*The film and the pictures show the virtual arm and example data.*
 
 ## What it does
 
